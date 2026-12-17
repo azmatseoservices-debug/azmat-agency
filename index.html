@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d19">
+<title>AZMAT ULLAH — B2B SEO & DIGITAL PR</title>
+<style>
+:root { --bg:#080d19; --surface:#101827; --surface2:#151f31; --border:#253249; --text:#edf3ff; --muted:#8998af; --blue:#3985ff; --green:#20c997; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); min-height:100vh; line-height:1.5; }
+a { color:inherit; text-decoration:none; }
+button,input,select { font:inherit; }
+.container { width:min(1450px,94%); margin:auto; }
+header { background:rgba(12,20,35,.96); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; backdrop-filter:blur(15px); }
+.navbar { min-height:82px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; padding:14px 0; }
+.brand { display:flex; align-items:center; gap:13px; }
+.brand-logo { width:45px; height:45px; border-radius:12px; background:linear-gradient(135deg,#246bff,#20c5d8); display:grid; place-items:center; color:#fff; font-weight:900; font-size:19px; }
+.brand h1 { font-size:17px; letter-spacing:.5px; font-weight:800; }
+.brand p { color:var(--muted); font-size:11px; letter-spacing:1.3px; margin-top:3px; }
+.header-actions { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+.email-link { color:#bdc9db; font-size:13px; }
+.whatsapp-btn { background:#16a765; color:#fff; border-radius:8px; padding:10px 17px; font-weight:700; font-size:13px; transition:.2s; }
+.whatsapp-btn:hover { background:#128b54; transform:translateY(-2px); }
+.hero { padding:55px 0 35px; background:radial-gradient(ellipse at 80% 10%,rgba(34,110,255,.17),transparent 45%),radial-gradient(ellipse at 10% 90%,rgba(34,197,230,.08),transparent 40%); }
+.eyebrow { display:inline-block; color:#65b6ff; border:1px solid rgba(65,147,255,.3); background:rgba(51,125,255,.09); padding:6px 12px; border-radius:30px; font-size:11px; font-weight:800; letter-spacing:1.5px; margin-bottom:16px; }
+.hero h2 { font-size:clamp(30px,5vw,52px); line-height:1.12; letter-spacing:-1.5px; max-width:850px; }
+.hero h2 span { background:linear-gradient(90deg,#4b91ff,#40d2df); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.hero-description { color:var(--muted); max-width:650px; font-size:15px; margin-top:15px; line-height:1.8; }
+.stats { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:10px 0 30px; }
+.stat-card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 22px; }
+.stat-card .label { color:var(--muted); font-size:12px; margin-bottom:7px; }
+.stat-card .number { font-size:26px; font-weight:800; }
+.stat-card .number.blue { color:#579cff; }
+.stat-card .number.green { color:#30d69b; }
+.stat-card .number.cyan { color:#42c9e8; }
+.catalog-heading { display:flex; align-items:center; justify-content:space-between; gap:15px; margin-bottom:18px; flex-wrap:wrap; }
+.catalog-heading h2 { font-size:24px; font-weight:800; }
+.catalog-heading p { color:var(--muted); font-size:13px; margin-top:4px; }
+.live-badge { display:flex; align-items:center; gap:8px; background:rgba(32,201,151,.09); border:1px solid rgba(32,201,151,.25); padding:8px 13px; border-radius:30px; color:#39d9a8; font-size:12px; font-weight:700; }
+.live-dot { width:8px; height:8px; background:#20c997; border-radius:50%; box-shadow:0 0 10px #20c997; }
+.filters { background:var(--surface); border:1px solid var(--border); padding:16px; border-radius:12px; display:grid; grid-template-columns:1fr 240px auto; gap:12px; margin-bottom:18px; }
+.search-wrap { position:relative; }
+.search-wrap span { position:absolute; left:14px; top:50%; transform:translateY(-50%); color:var(--muted); font-size:17px; }
+.filters input,.filters select { width:100%; height:45px; background:#0b1322; border:1px solid var(--border); border-radius:8px; color:var(--text); padding:0 13px; outline:none; font-size:13px; }
+.filters input { padding-left:42px; }
+.filters input:focus,.filters select:focus { border-color:var(--blue); }
+.reset-btn { border:1px solid var(--border); background:var(--surface2); color:#c4d0e2; border-radius:8px; padding:0 17px; cursor:pointer; font-size:13px; font-weight:700; }
+.reset-btn:hover { border-color:var(--blue); }
+.table-wrapper { width:100%; overflow-x:auto; background:var(--surface); border:1px solid var(--border); border-radius:12px; margin-bottom:35px; }
+table { width:100%; min-width:1100px; border-collapse:collapse; text-align:left; }
+thead { background:#162238; }
+th { padding:15px 13px; font-size:11px; text-transform:uppercase; letter-spacing:.7px; color:#a6b8d2; white-space:nowrap; }
+td { padding:14px 13px; border-top:1px solid rgba(45,61,84,.65); font-size:13px; white-space:nowrap; }
+tbody tr:hover { background:#17243a; }
+.domain-link { color:#64a8ff; font-weight:700; }
+.domain-link:hover { color:#8dc5ff; text-decoration:underline; }
+.niche-tag { display:inline-block; padding:5px 9px; border-radius:5px; background:rgba(65,139,255,.1); color:#8bbcff; font-size:11px; font-weight:700; max-width:240px; overflow:hidden; text-overflow:ellipsis; vertical-align:middle; }
+.metric { font-weight:800; color:#dce9ff; }
+.traffic { color:#40d8a5; font-weight:700; }
+.price { font-weight:800; color:#f4c76a; }
+.link-type { color:#b7c7dc; font-size:12px; }
+.book-btn { display:inline-block; padding:8px 14px; background:linear-gradient(135deg,#2777f5,#2857d8); color:#fff; border-radius:6px; font-size:11px; font-weight:800; transition:.2s; }
+.book-btn:hover { transform:translateY(-2px); box-shadow:0 5px 15px rgba(39,119,245,.25); }
+.status-message { padding:40px 15px; text-align:center; color:var(--muted); font-size:14px; }
+.error { color:#ff8585; }
+.spinner { width:27px; height:27px; border:3px solid #263954; border-top-color:var(--blue); border-radius:50%; animation:spin .8s linear infinite; margin:0 auto 12px; }
+@keyframes spin { to { transform:rotate(360deg); } }
+.pagination-info { display:flex; justify-content:space-between; align-items:center; gap:15px; flex-wrap:wrap; color:var(--muted); font-size:12px; padding:0 2px 30px; }
+footer { background:#0d1524; border-top:1px solid var(--border); padding:28px 0; }
+.footer-inner { display:flex; justify-content:space-between; align-items:center; gap:15px; flex-wrap:wrap; }
+footer p { color:var(--muted); font-size:12px; }
+footer strong { color:#dce8f9; }
+.footer-links { display:flex; gap:18px; font-size:12px; color:#8fa7c7; }
+@media(max-width:750px){ .stats{grid-template-columns:1fr;} .filters{grid-template-columns:1fr;} .filters select,.reset-btn{height:44px;} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <div class="brand">
+      <div class="brand-logo">AU</div>
+      <div>
+        <h1>AZMAT ULLAH</h1>
+        <p>B2B SEO & DIGITAL PR</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <a class="email-link" href="mailto:azmat.seoservices@gmail.com">✉ azmat.seoservices@gmail.com</a>
+      <a class="whatsapp-btn" href="https://wa.me" target="_blank" rel="noopener noreferrer">WhatsApp Us ↗</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">PREMIUM SEO & DIGITAL PR SOLUTIONS</div>
+      <h2>Grow Your Brand With <span>Premium Guest Posting</span> & Digital PR.</h2>
+      <p class="hero-description">Explore our live publisher inventory featuring quality websites across multiple niches and regions. Find the right SEO placements for your clients and book directly through WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="stats">
+      <div class="stat-card">
+        <div class="label">TOTAL AVAILABLE WEBSITES</div>
+        <div class="number blue" id="totalSites">--</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">MATCHING WEBSITES</div>
+        <div class="number green" id="matchingSites">--</div>
+      </div>
+      <div class="stat-card">
+        <div class="label">CATALOG STATUS</div>
+        <div class="number cyan" id="catalogStatus" style="font-size:19px">Loading...</div>
+      </div>
+    </div>
+
+    <div class="catalog-heading">
+      <div>
+        <h2>Publisher Website Catalog</h2>
+        <p>Browse, filter and discover available guest posting websites.</p>
+      </div>
+      <div class="live-badge"><span class="live-dot"></span> LIVE CATALOG</div>
+    </div>
+
+    <div class="filters">
+      <div class="search-wrap">
+        <span>⌕</span>
+        <input type="search" id="searchInput" placeholder="Search website domain or niche..." autocomplete="off">
+      </div>
+      <select id="nicheFilter">
+        <option value="all">All Niches & Regions</option>
+        <option value="uk">UK</option>
+        <option value="germany">Germany</option>
+        <option value="tech">Tech</option>
+        <option value="business">Business</option>
+        <option value="casino">Casino</option>
+        <option value="cbd">CBD</option>
+        <option value="news">News</option>
+      </select>
+      <button class="reset-btn" id="resetBtn" type="button">↻ Reset Filters</button>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Website URL</th>
+            <th>Niche / Category</th>
+            <th>DA</th>
+            <th>DR</th>
+            <th>Traffic</th>
+            <th>Link & TAT</th>
+            <th>Client Price</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="catalogBody">
+          <tr><td colspan="9"><div class="status-message"><div class="spinner"></div>Loading live publisher catalog...</div></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+
+
